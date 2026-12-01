@@ -1,0 +1,36 @@
+# local-traffic
+
+Count the traffic in your street: vehicles, speed and noise, measured by a Raspberry Pi in your window.
+
+* **Privacy first:** video is processed on the device and never leaves it. The server receives counts and
+  histograms and, visible only to the owner, a still snapshot of the camera view
+* **Runs at the edge:** a Raspberry Pi 5 with Camera Module 3 and a Hailo AI accelerator (51 fps, YOLOv8n), or any PC
+* **Counts on lines and in zones**, per class: car, truck, bus, motorcycle, bicycle, person, with direction and speed
+* **Share or keep:** publish your statistics on the map at [localtraffic.live](https://localtraffic.live), run your
+  own server, or keep everything on the device
+* **Extensible:** detectors and trackers can be swapped
+
+| Live view | Statistics | Camera perspective |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_statistics.png" height="220" alt="Statistics on the device"> | <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_camera_perspective.png" height="220" alt="Camera perspective: a rectangle on the road with its real size"> |
+
+On [localtraffic.live](https://localtraffic.live) the public cameras show up on a map: how many vehicles passed,
+when the rush hours are, how fast they went and how loud they were.
+
+<img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/server_map_statistics.png" height="300" alt="The map with the statistics of one camera">
+
+## Repositories
+
+| repository | what |
+|---|---|
+| [edge](https://github.com/local-traffic/edge) | the app on the Raspberry Pi: detection, tracking, counting, speed, web UI, reporting |
+| [server](https://github.com/local-traffic/server) | the localtraffic.live server (Django): receives signed 5-minute reports and shows them on the map |
+| [rpi5-window-camera-mount](https://github.com/local-traffic/rpi5-window-camera-mount) | 3D-printable window mount for the Pi 5 and Camera Module 3, printed without supports |
+| [local-traffic](https://github.com/local-traffic/local-traffic) | the umbrella: pins the component versions that work together, the edge ↔ server contracts and the end-to-end tests |
+
+## Build one
+
+1. Get a Raspberry Pi 5, a Camera Module 3 and a Hailo AI Kit (optional, the CPU works too, slower)
+2. Print the [window mount](https://github.com/local-traffic/rpi5-window-camera-mount)
+3. Install [edge](https://github.com/local-traffic/edge#raspberry-pi) and draw your counting lines in its web UI
+4. Optionally pair the device with [localtraffic.live](https://localtraffic.live) to put it on the map
