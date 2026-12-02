@@ -1,22 +1,23 @@
 # local-traffic
 
-Count the traffic in your street: vehicles, speed and noise, measured by a Raspberry Pi in your window.
+Count the traffic in your street - vehicles, speed and noise, measured by a Raspberry Pi in your window.
+
 
 * **Privacy first:** video is processed on the device and never leaves it. The server receives counts and
   histograms and, visible only to the owner, a still snapshot of the camera view
 * **Runs at the edge:** a Raspberry Pi 5 with Camera Module 3 and a Hailo AI accelerator (51 fps, YOLOv8n), or any PC
 * **Counts on lines and in zones**, per class: car, truck, bus, motorcycle, bicycle, person, with direction and speed
-* **Share or keep:** publish your statistics on the map at [localtraffic.live](https://localtraffic.live), run your
+* **Publish or keep local:** publish your statistics on the map at [localtraffic.live](https://localtraffic.live), run your
   own server, or keep everything on the device
 * **Extensible:** detectors and trackers can be swapped
 
-# Edge device (local networks)
+# Edge device (local network only)
 
 | Live view | Statistics |
 |:---:|:---:|
-| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_statistics.png" height="220" alt="Statistics on the device"> |
+| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_live_view.png" height="160" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_statistics.png" height="160" alt="Statistics on the device"> |
 | **Speed calibration** | **Noise level** |
-| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_speed_calibration.png" height="220" alt="Speed calibration: a rectangle on the road with its real size turns pixels into meters"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_noise.png" height="220" alt="Noise measurement: the microphone and the live noise level in dB(A)"> |
+| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_speed_calibration.png" height="160" alt="Speed calibration: a rectangle on the road with its real size turns pixels into meters"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_noise.png" height="160" alt="Noise measurement: the microphone and the live noise level in dB(A)"> |
 
 # Window Mount
 
@@ -27,8 +28,9 @@ joint, and the unit lifts off a pad taped to the glass. Printed without supports
 <a href="https://github.com/local-traffic/rpi5-window-camera-mount"><img src="https://raw.githubusercontent.com/local-traffic/rpi5-window-camera-mount/main/anim/purpose.gif" height="200" alt="The mount on a window: the camera aims on a ball joint, and the unit lifts off a pad taped to the glass"></a>
 
 # Public server
+To show the trafic data publicly register your device on [localtraffic.live](https://localtraffic.live). only 5 min traffic statistics 5 minute are sent to server.
 On [localtraffic.live](https://localtraffic.live) the public cameras show up on a map: how many vehicles passed,
-when the rush hours are, how fast they went and how loud they were. Edge devices owners can link to this server and report statistics there,
+when the rush hours are, how fast they went and how loud they were. Owners of edge devices can link them to this server and report their statistics there.
 
 <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/server_map_statistics.png" height="300" alt="The map with the statistics of one camera">
 
@@ -63,5 +65,4 @@ when the rush hours are, how fast they went and how loud they were. Edge devices
   ([OTVision](https://github.com/OpenTrafficCam/OTVision)) and analyses their trajectories
   ([OTAnalytics](https://github.com/OpenTrafficCam/OTAnalytics)) afterwards on a PC
 
-local-traffic detects and counts live on the device, so no video has to be stored or moved, and reports the counts
-to a server that shows them on a map.
+
