@@ -12,12 +12,12 @@ Count the traffic in your street: vehicles, speed and noise, measured by a Raspb
 
 | Live view | Statistics | Camera perspective |
 |:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_statistics.png" height="220" alt="Statistics on the device"> | <img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/edge_camera_perspective.png" height="220" alt="Camera perspective: a rectangle on the road with its real size"> |
+| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_statistics.png" height="220" alt="Statistics on the device"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_camera_perspective.png" height="220" alt="Camera perspective: a rectangle on the road with its real size"> |
 
 On [localtraffic.live](https://localtraffic.live) the public cameras show up on a map: how many vehicles passed,
 when the rush hours are, how fast they went and how loud they were.
 
-<img src="https://raw.githubusercontent.com/local-traffic/local-traffic/main/docs/images/server_map_statistics.png" height="300" alt="The map with the statistics of one camera">
+<img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/server_map_statistics.png" height="300" alt="The map with the statistics of one camera">
 
 ## Repositories
 
@@ -26,7 +26,7 @@ when the rush hours are, how fast they went and how loud they were.
 | [edge](https://github.com/local-traffic/edge) | the app on the Raspberry Pi: detection, tracking, counting, speed, web UI, reporting |
 | [server](https://github.com/local-traffic/server) | the localtraffic.live server (Django): receives signed 5-minute reports and shows them on the map |
 | [rpi5-window-camera-mount](https://github.com/local-traffic/rpi5-window-camera-mount) | 3D-printable window mount for the Pi 5 and Camera Module 3, printed without supports |
-| [local-traffic](https://github.com/local-traffic/local-traffic) | the umbrella: pins the component versions that work together, the edge ↔ server contracts and the end-to-end tests |
+| [dev-workspace](https://github.com/local-traffic/dev-workspace) | for development: all components as submodules, the edge ↔ server contracts, end-to-end tests, tagged versions that work together |
 
 ## Build one
 
@@ -34,3 +34,21 @@ when the rush hours are, how fast they went and how loud they were.
 2. Print the [window mount](https://github.com/local-traffic/rpi5-window-camera-mount)
 3. Install [edge](https://github.com/local-traffic/edge#raspberry-pi) and draw your counting lines in its web UI
 4. Optionally pair the device with [localtraffic.live](https://localtraffic.live) to put it on the map
+
+## Planned
+
+* Detecting dangerous traffic situations
+* Reporting cut-through traffic
+* Parking: which places are used over time, and which are free now
+
+## Similar projects
+
+* [speed-camera](https://github.com/pageauc/speed-camera): a long-running Raspberry Pi speed camera with OpenCV
+  motion tracking, a web server and SQLite
+* [OpenTrafficCam](https://github.com/OpenTrafficCam): records video on a Raspberry Pi
+  ([OTCamera](https://github.com/OpenTrafficCam/OTCamera)), then detects and tracks road users
+  ([OTVision](https://github.com/OpenTrafficCam/OTVision)) and analyses their trajectories
+  ([OTAnalytics](https://github.com/OpenTrafficCam/OTAnalytics)) afterwards on a PC
+
+local-traffic detects and counts live on the device, so no video has to be stored or moved, and reports the counts
+to a server that shows them on a map.
