@@ -10,12 +10,25 @@ Count the traffic in your street: vehicles, speed and noise, measured by a Raspb
   own server, or keep everything on the device
 * **Extensible:** detectors and trackers can be swapped
 
-| Live view | Statistics | Camera perspective |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_statistics.png" height="220" alt="Statistics on the device"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_camera_perspective.png" height="220" alt="Camera perspective: a rectangle on the road with its real size"> |
+# Edge device (local networks)
 
+| Live view | Statistics |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_live_view.png" height="220" alt="Live view: lines across the street and the cars crossing them"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_statistics.png" height="220" alt="Statistics on the device"> |
+| **Speed calibration** | **Noise level** |
+| <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_speed_calibration.png" height="220" alt="Speed calibration: a rectangle on the road with its real size turns pixels into meters"> | <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/edge_noise.png" height="220" alt="Noise measurement: the microphone and the live noise level in dB(A)"> |
+
+# Window Mount
+
+A 3D-printable mount holds the Raspberry Pi 5 and its camera on the inside of a window: the camera aims on a ball
+joint, and the unit lifts off a pad taped to the glass. Printed without supports, see
+[rpi5-window-camera-mount](https://github.com/local-traffic/rpi5-window-camera-mount).
+
+<a href="https://github.com/local-traffic/rpi5-window-camera-mount"><img src="https://raw.githubusercontent.com/local-traffic/rpi5-window-camera-mount/main/anim/purpose.gif" height="200" alt="The mount on a window: the camera aims on a ball joint, and the unit lifts off a pad taped to the glass"></a>
+
+# Public server
 On [localtraffic.live](https://localtraffic.live) the public cameras show up on a map: how many vehicles passed,
-when the rush hours are, how fast they went and how loud they were.
+when the rush hours are, how fast they went and how loud they were. Edge devices owners can link to this server and report statistics there,
 
 <img src="https://raw.githubusercontent.com/local-traffic/.github/main/profile/images/server_map_statistics.png" height="300" alt="The map with the statistics of one camera">
 
